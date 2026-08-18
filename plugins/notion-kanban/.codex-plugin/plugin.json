@@ -1,0 +1,27 @@
+{
+  "name": "notion-kanban",
+  "version": "0.1.0",
+  "description": "Let Codex manage project requirements, implementation tasks, releases, and bugs in Notion while you review the board.",
+  "author": {
+    "name": "ZhechenLi",
+    "url": "https://github.com/ZhechenLi"
+  },
+  "homepage": "https://github.com/ZhechenLi/notion-kanban#readme",
+  "repository": "https://github.com/ZhechenLi/notion-kanban",
+  "license": "MIT",
+  "keywords": ["notion", "kanban", "codex", "requirements", "project-management"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Notion Kanban",
+    "shortDescription": "Let Codex run your Notion project board.",
+    "longDescription": "A lightweight Notion Kanban workflow for requirements, implementation tasks, release evidence, and production bugs. You review the board; Codex performs the updates.",
+    "developerName": "ZhechenLi",
+    "category": "Productivity",
+    "capabilities": ["Notion", "Project management"],
+    "defaultPrompt": [
+      "/nk init",
+      "/nk status",
+      "/nk 新建需求：给低流量 Web App 增加请求上限"
+    ]
+  }
+}

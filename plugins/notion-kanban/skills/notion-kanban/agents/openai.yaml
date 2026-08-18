@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Kanban"
+  short_description: "Manage project requirements, tasks, and bugs in Notion"
+  default_prompt: "Use $notion-kanban to show or update the current project’s Notion Kanban."

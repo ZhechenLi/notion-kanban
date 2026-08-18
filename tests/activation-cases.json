@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "/nk init",
+    "expected": "activate",
+    "reason": "Primary initialization command"
+  },
+  {
+    "prompt": "/nk 新建需求：支持暂停动态请求",
+    "expected": "activate",
+    "reason": "Create a requirement through the primary prefix"
+  },
+  {
+    "prompt": "/tb 把 REQ-003 拆成实现任务",
+    "expected": "activate",
+    "reason": "Compatibility alias with an implementation split"
+  },
+  {
+    "prompt": "把这个项目的上线 Bug 记录到对应的 Notion Kanban",
+    "expected": "activate",
+    "reason": "Natural-language Notion project board mutation"
+  },
+  {
+    "prompt": "检查当前项目的 Notion 任务板为什么没有绑定",
+    "expected": "activate",
+    "reason": "Natural-language diagnosis request"
+  },
+  {
+    "prompt": "实现 src/api.ts 里的限流逻辑",
+    "expected": "do_not_activate",
+    "reason": "Coding request with no Notion board operation"
+  },
+  {
+    "prompt": "解释一下 Kanban 方法的历史",
+    "expected": "do_not_activate",
+    "reason": "General knowledge question"
+  },
+  {
+    "prompt": "帮我在 GitHub 创建一个 issue",
+    "expected": "do_not_activate",
+    "reason": "GitHub issue request is outside the Notion workflow"
+  }
+]
